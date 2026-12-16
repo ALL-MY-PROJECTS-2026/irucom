@@ -1,7 +1,7 @@
 :HL["/_next/static/chunks/0zp_x3m53gqr_.css","style"]
-:HL["/_next/static/chunks/0qbe0rh57pg53.css","style"]
+:HL["/_next/static/chunks/3ki6a13sj0x_z.css","style"]
 :HC["/",""]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"office-comp2","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"courses","h":131168,"c":"$Q2"}]]
-0:{"b":"3DKaIB2-NV1I0kpW6jYcD","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"w1S1JXVzLYImZnozABAvr","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
