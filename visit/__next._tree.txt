@@ -1,6 +1,6 @@
-:HL["/irucom/_next/static/chunks/0zp_x3m53gqr_.css","style"]
-:HL["/irucom/_next/static/chunks/0hilj4tz380da.css","style"]
+:HL["/_next/static/chunks/0zp_x3m53gqr_.css","style"]
+:HL["/_next/static/chunks/0hilj4tz380da.css","style"]
 :HC["/",""]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"visit","h":96,"c":"$Q2"}]]
-0:{"b":"xUjDygd3MqWa6i-rdlN_A","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"_PHOzpjfvbrTpUoEzKIsz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
