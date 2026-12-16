@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex" />
+<title>이루컴퓨터아트학원 위치 지도 (카카오맵)</title>
+<!--
+  카카오맵 "약도 만들기"에서 받은 퍼가기 코드 (개발자 키 불필요).
+  위치가 바뀌면 카카오맵에서 약도를 다시 만들고 timestamp 와 key 를 바꾼다.
+  로더가 document.write 를 쓰기 때문에 React 안에 바로 넣지 않고 iframe 으로 띄운다.
+-->
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; }
+</style>
+</head>
+<body>
+<div id="daumRoughmapContainer1797394997819" class="root_daum_roughmap root_daum_roughmap_landing"></div>
+<script charset="UTF-8" class="daum_roughmap_loader_script" src="https://t1.kakaocdn.net/kakaomapweb/roughmap/loader/prod/roughmapLoader.js"></script>
+<script>
+  // 퍼가기 지도는 크기가 고정이라 화면 크기에 맞춰 그리고, 폭이 바뀌면 다시 그린다.
+  var width = window.innerWidth;
+  new daum.roughmap.Lander({
+    timestamp: '1797394997819',
+    key: '6sn2apun5hb',
+    mapWidth: String(width),
+    mapHeight: String(window.innerHeight),
+  }).render();
+  var timer;
+  window.addEventListener('resize', function () {
+    clearTimeout(timer);
+    timer = setTimeout(function () {
+      if (window.innerWidth !== width) location.reload();
+    }, 300);
+  });
+</script>
+</body>
+</html>
