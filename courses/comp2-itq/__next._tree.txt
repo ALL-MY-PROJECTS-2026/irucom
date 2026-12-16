@@ -1,7 +1,7 @@
-:HL["/_next/static/chunks/0zp_x3m53gqr_.css","style"]
-:HL["/_next/static/chunks/0hilj4tz380da.css","style"]
+:HL["/irucom/_next/static/chunks/0zp_x3m53gqr_.css","style"]
+:HL["/irucom/_next/static/chunks/0hilj4tz380da.css","style"]
 :HC["/",""]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"comp2-itq","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"courses","h":131168,"c":"$Q2"}]]
-0:{"b":"jjP9pbudwqSyBA6sRcsJW","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"xUjDygd3MqWa6i-rdlN_A","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
