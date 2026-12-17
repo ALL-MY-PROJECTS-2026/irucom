@@ -1,7 +1,7 @@
 :HL["/_next/static/chunks/0zp_x3m53gqr_.css","style"]
-:HL["/_next/static/chunks/3ki6a13sj0x_z.css","style"]
+:HL["/_next/static/chunks/0bn9own398epv.css","style"]
 :HC["/",""]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"accounting2","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"courses","h":131168,"c":"$Q2"}]]
-0:{"b":"_zRzQtQfk-U740soPRgF1","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"c4nl0sSYKobkco3nr5B29","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
