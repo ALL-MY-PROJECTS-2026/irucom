@@ -4,4 +4,4 @@
 :HL["/_next/static/media/class.1f7zqthgio55a.jpg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"about","h":96,"c":"$Q2"}]]
-0:{"b":"nF8dvXoDs5YEJLxyTJshy","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"v3_0z59PB0P52FgWZ-x8l","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
